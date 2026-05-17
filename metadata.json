@@ -1,0 +1,6 @@
+{
+  "name": "REWARD UNION",
+  "description": "Exclusive social platform and ranking system curated by zezo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
